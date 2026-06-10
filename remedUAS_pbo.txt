@@ -1,0 +1,9 @@
+﻿Build started at 00:50...
+1>------ Build started: Project: Remidi_PBO, Configuration: Debug Any CPU ------
+1>C:\Users\yudia\Desktop\C#\Remidi_PBO\Program.cs(36,16,36,27): warning CS8618: Non-nullable field 'namaPengunjung' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable.
+1>C:\Users\yudia\Desktop\C#\Remidi_PBO\Program.cs(36,16,36,27): warning CS8618: Non-nullable field 'idTiket' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable.
+1>C:\Users\yudia\Desktop\C#\Remidi_PBO\Program.cs(36,16,36,27): warning CS8618: Non-nullable field 'wahanaUtama' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable.
+1>C:\Users\yudia\Desktop\C#\Remidi_PBO\Program.cs(99,23,99,33): warning CS8618: Non-nullable property 'JenisTiket' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+1>  Remidi_PBO -> C:\Users\yudia\Desktop\C#\Remidi_PBO\bin\Debug\net10.0-windows\Remidi_PBO.dll
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 00:50 and took 02,122 seconds ==========
